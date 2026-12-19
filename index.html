@@ -1,0 +1,2150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Smart Class Connect — personalised online classes, expert tutors and live learning for students in the UAE and around the world.">
+    <meta name="keywords"
+        content="online classes UAE, online tutoring UAE, private tutors UAE, IB, IGCSE, CBSE, GCSE, A-Level, AP, coding, English, science, exam preparation">
+    <meta name="theme-color" content="#087f73">
+    <title>Smart Class Connect | Global Online Learning Platform</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+        :root {
+            --ink: #102a2b;
+            --muted: #617273;
+            --teal: #087f73;
+            --teal2: #10a996;
+            --mint: #e9f8f4;
+            --cream: #fbfaf6;
+            --gold: #d6a84f;
+            --line: #dce8e5;
+            --white: #fff;
+            --dark: #0d3030;
+            --shadow: 0 20px 55px rgba(16, 42, 43, .10);
+            --radius: 24px
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px
+        }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+            color: var(--ink);
+            background: var(--cream);
+            line-height: 1.55;
+            overflow-x: hidden;
+            padding-top: 76px
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            line-height: 1.12
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit
+        }
+
+        button,
+        input,
+        select,
+        textarea {
+            font: inherit
+        }
+
+        button {
+            cursor: pointer
+        }
+
+        .container {
+            width: min(1180px, 92%);
+            margin: auto
+        }
+
+        .section {
+            padding: 92px 0;
+            position: relative
+        }
+
+        .section-head {
+            max-width: 760px;
+            margin-bottom: 42px
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--teal);
+            font-weight: 800;
+            font-size: .76rem;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            margin-bottom: 14px
+        }
+
+        .eyebrow:before {
+            content: "";
+            width: 25px;
+            height: 2px;
+            background: var(--gold)
+        }
+
+        .section-head h2 {
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            letter-spacing: -.045em
+        }
+
+        .section-head p {
+            color: var(--muted);
+            font-size: 1.02rem;
+            margin-top: 14px
+        }
+
+        .btn {
+            border: 0;
+            border-radius: 13px;
+            padding: 13px 19px;
+            font-weight: 800;
+            transition: .25s;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px
+        }
+
+        .btn-primary {
+            background: var(--teal);
+            color: #fff;
+            box-shadow: 0 12px 28px rgba(8, 127, 115, .22)
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            background: #06695f
+        }
+
+        .btn-light {
+            background: #fff;
+            border: 1px solid var(--line)
+        }
+
+        .btn-light:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow)
+        }
+
+        .btn-gold {
+            background: #e9c56f;
+            color: #263d35
+        }
+
+        .pill {
+            border: 1px solid var(--line);
+            background: #fff;
+            border-radius: 999px;
+            padding: 6px 11px;
+            font-size: .76rem;
+            font-weight: 800
+        }
+
+        /* navbar */
+        .top-navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 76px;
+            background: rgba(255, 255, 255, .96);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(16, 42, 43, .04)
+        }
+
+        .top-nav-container {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            gap: 18px
+        }
+
+        .brand-word {
+            font-family: "Plus Jakarta Sans";
+            font-weight: 800;
+            font-size: 1.05rem;
+            white-space: nowrap
+        }
+
+        .brand-word span {
+            color: var(--teal)
+        }
+
+        .top-search {
+            flex: 1;
+            max-width: 500px;
+            margin: auto;
+            position: relative
+        }
+
+        .top-search input {
+            width: 100%;
+            padding: 11px 42px 11px 17px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: var(--cream);
+            outline: none
+        }
+
+        .top-search input:focus {
+            border-color: var(--teal);
+            background: #fff;
+            box-shadow: 0 0 0 4px rgba(8, 127, 115, .08)
+        }
+
+        .search-btn {
+            position: absolute;
+            right: 8px;
+            top: 5px;
+            width: 34px;
+            height: 34px;
+            border: 0;
+            background: transparent;
+            color: var(--teal);
+            font-size: 1rem
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px
+        }
+
+        .login {
+            padding: 10px 20px;
+            border-radius: 999px;
+            background: var(--teal);
+            color: #fff;
+            font-weight: 800
+        }
+
+        .menu-btn {
+            width: 42px;
+            height: 42px;
+            border: 1px solid var(--line);
+            background: #fff;
+            border-radius: 12px;
+            font-size: 1.25rem
+        }
+
+        .drawer {
+            position: fixed;
+            top: 76px;
+            right: -360px;
+            width: min(350px, 92vw);
+            height: calc(100vh - 76px);
+            background: #fff;
+            z-index: 999;
+            border-left: 1px solid var(--line);
+            box-shadow: -20px 0 60px rgba(0, 0, 0, .12);
+            padding: 24px;
+            transition: .3s;
+            overflow: auto
+        }
+
+        .drawer.open {
+            right: 0
+        }
+
+        .drawer h3 {
+            margin-bottom: 16px
+        }
+
+        .drawer a {
+            display: block;
+            padding: 13px 12px;
+            border-radius: 12px;
+            font-weight: 700
+        }
+
+        .drawer a:hover {
+            background: var(--mint);
+            color: var(--teal)
+        }
+
+        .drawer .drawer-cta {
+            margin-top: 16px
+        }
+
+        .overlay {
+            position: fixed;
+            inset: 76px 0 0;
+            background: rgba(7, 34, 34, .25);
+            z-index: 998;
+            display: none
+        }
+
+        .overlay.show {
+            display: block
+        }
+
+        /* hero */
+        .hero {
+            min-height: 690px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background: radial-gradient(circle at 82% 25%, rgba(16, 169, 150, .13), transparent 31%), radial-gradient(circle at 12% 78%, rgba(214, 168, 79, .10), transparent 26%), var(--cream)
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.05fr .95fr;
+            gap: 58px;
+            align-items: center
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 6vw, 5.4rem);
+            letter-spacing: -.065em;
+            max-width: 760px
+        }
+
+        .hero h1 span {
+            color: var(--teal)
+        }
+
+        .hero-copy>p {
+            font-size: 1.14rem;
+            color: var(--muted);
+            max-width: 650px;
+            margin: 22px 0 27px
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 11px;
+            flex-wrap: wrap
+        }
+
+        .trust {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-top: 25px;
+            color: var(--muted);
+            font-size: .84rem
+        }
+
+        .stars {
+            color: #d19d27;
+            font-weight: 900
+        }
+
+        .hero-art {
+            height: 510px;
+            position: relative
+        }
+
+        .orbit {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            border: 1px dashed #c8dfda;
+            border-radius: 50%;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            animation: spin 30s linear infinite
+        }
+
+        .orbit:before,
+        .orbit:after {
+            content: "";
+            position: absolute;
+            width: 9px;
+            height: 9px;
+            background: var(--teal);
+            border-radius: 50%;
+            box-shadow: 0 0 0 8px rgba(8, 127, 115, .1)
+        }
+
+        .orbit:before {
+            top: 14%;
+            left: 4%
+        }
+
+        .orbit:after {
+            bottom: 8%;
+            right: 10%
+        }
+
+        .hero-card {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 310px;
+            height: 385px;
+            border-radius: 32px;
+            background: linear-gradient(150deg, #d8eee9, #9acbc2);
+            box-shadow: 0 30px 70px rgba(16, 42, 43, .18);
+            overflow: hidden
+        }
+
+        .hero-person {
+            position: absolute;
+            bottom: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 170px;
+            height: 270px;
+            background: #173f40;
+            border-radius: 90px 90px 25px 25px
+        }
+
+        .hero-person:before {
+            content: "";
+            position: absolute;
+            width: 96px;
+            height: 96px;
+            background: #9b684c;
+            border-radius: 50%;
+            top: -57px;
+            left: 37px;
+            box-shadow: 0 -9px 0 7px #253536
+        }
+
+        .hero-person:after {
+            content: "";
+            position: absolute;
+            width: 79px;
+            height: 92px;
+            background: #f3d7c0;
+            top: 18px;
+            left: 45px;
+            border-radius: 45%
+        }
+
+        .live-badge {
+            position: absolute;
+            top: 18px;
+            left: 18px;
+            background: #fff;
+            border-radius: 999px;
+            padding: 7px 10px;
+            font-size: .7rem;
+            font-weight: 800
+        }
+
+        .live-badge i {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: #ef5c55;
+            border-radius: 50%;
+            margin-right: 5px
+        }
+
+        .float {
+            position: absolute;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 12px 14px;
+            box-shadow: var(--shadow);
+            font-size: .78rem
+        }
+
+        .float strong {
+            display: block;
+            font-size: .95rem
+        }
+
+        .f1 {
+            top: 30px;
+            right: -4px
+        }
+
+        .f2 {
+            bottom: 55px;
+            left: -18px
+        }
+
+        .f3 {
+            bottom: 10px;
+            right: 15px
+        }
+
+        /* general cards */
+        .grid3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px
+        }
+
+        .grid4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 24px;
+            transition: .25s
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow)
+        }
+
+        .icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 14px;
+            background: var(--mint);
+            color: var(--teal);
+            display: grid;
+            place-items: center;
+            font-size: 1.2rem;
+            font-weight: 900;
+            margin-bottom: 17px
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: .87rem;
+            margin-top: 8px
+        }
+
+        .soft {
+            background: #f2f7f5
+        }
+
+        .dark {
+            background: var(--dark);
+            color: #fff
+        }
+
+        .dark .section-head p {
+            color: #a8c2bf
+        }
+
+        .dark .card {
+            background: #163d3d;
+            border-color: rgba(255, 255, 255, .1)
+        }
+
+        .dark .card p {
+            color: #b9cecb
+        }
+
+        /* courses */
+        .course-tools {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 22px
+        }
+
+        .filter {
+            border: 1px solid var(--line);
+            background: #fff;
+            border-radius: 999px;
+            padding: 9px 14px;
+            font-weight: 800;
+            font-size: .8rem
+        }
+
+        .filter.active,
+        .filter:hover {
+            background: var(--teal);
+            color: #fff;
+            border-color: var(--teal)
+        }
+
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px
+        }
+
+        .course {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: .25s
+        }
+
+        .course:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow)
+        }
+
+        .course-top {
+            height: 145px;
+            background: linear-gradient(135deg, #dff2ed, #c7e4dd);
+            padding: 17px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start
+        }
+
+        .course:nth-child(2n) .course-top {
+            background: linear-gradient(135deg, #f5ead1, #e9d6a7)
+        }
+
+        .course:nth-child(3n) .course-top {
+            background: linear-gradient(135deg, #e5eaf1, #ccd6e4)
+        }
+
+        .course-body {
+            padding: 19px
+        }
+
+        .course-body h3 {
+            font-size: 1rem
+        }
+
+        .course-body p {
+            color: var(--muted);
+            font-size: .82rem;
+            margin: 7px 0 14px
+        }
+
+        .meta {
+            display: flex;
+            gap: 7px;
+            flex-wrap: wrap
+        }
+
+        .course.hidden {
+            display: none
+        }
+
+        /* programs */
+        .program {
+            border-radius: 23px;
+            padding: 25px;
+            min-height: 245px;
+            background: #fff;
+            border: 1px solid var(--line);
+            display: flex;
+            flex-direction: column
+        }
+
+        .program:nth-child(2) {
+            background: #f7f2e8
+        }
+
+        .program:nth-child(3) {
+            background: #eef2f5
+        }
+
+        .program:nth-child(4) {
+            background: #edf6f1
+        }
+
+        .program h3 {
+            margin: 35px 0 10px;
+            font-size: 1.05rem
+        }
+
+        .program p {
+            font-size: .83rem;
+            color: var(--muted)
+        }
+
+        .program a {
+            margin-top: auto;
+            color: var(--teal);
+            font-size: .8rem;
+            font-weight: 800
+        }
+
+        /* mentors */
+        .mentor-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px
+        }
+
+        .mentor {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 15px
+        }
+
+        .mentor-avatar {
+            height: 145px;
+            border-radius: 15px;
+            background: linear-gradient(145deg, #dcefe9, #b7d5ce);
+            display: grid;
+            place-items: center;
+            font-size: 2.8rem
+        }
+
+        .mentor h3 {
+            font-size: .98rem;
+            margin-top: 13px
+        }
+
+        .mentor p {
+            font-size: .78rem;
+            color: var(--muted);
+            margin: 5px 0 12px
+        }
+
+        .mentor .btn {
+            width: 100%;
+            padding: 9px;
+            font-size: .78rem
+        }
+
+        /* dashboard */
+        .dashboard {
+            display: grid;
+            grid-template-columns: 1.5fr .9fr;
+            gap: 15px;
+            background: #163d3d;
+            padding: 15px;
+            border-radius: 25px
+        }
+
+        .dash-main,
+        .dash-side {
+            background: #102e2f;
+            border-radius: 18px;
+            padding: 20px
+        }
+
+        .dash-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin: 18px 0
+        }
+
+        .stat {
+            background: #173b3b;
+            border-radius: 14px;
+            padding: 14px
+        }
+
+        .stat small {
+            color: #a8c2bf
+        }
+
+        .stat b {
+            display: block;
+            font-size: 1.35rem;
+            margin-top: 5px
+        }
+
+        .progressbar {
+            height: 7px;
+            background: #315554;
+            border-radius: 99px;
+            overflow: hidden
+        }
+
+        .progressbar i {
+            display: block;
+            width: 78%;
+            height: 100%;
+            background: #7ad6c8;
+            border-radius: 99px
+        }
+
+        .dash-side p {
+            color: #a8c2bf;
+            font-size: .82rem
+        }
+
+        .task {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, .08);
+            font-size: .8rem
+        }
+
+        .task:last-child {
+            border: 0
+        }
+
+        /* steps and comparisons */
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+            position: relative
+        }
+
+        .steps:before {
+            content: "";
+            position: absolute;
+            top: 29px;
+            left: 12%;
+            right: 12%;
+            height: 1px;
+            background: var(--line)
+        }
+
+        .step {
+            text-align: center;
+            padding: 0 15px;
+            position: relative
+        }
+
+        .step-no {
+            width: 58px;
+            height: 58px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            background: #fff;
+            border: 1px solid var(--line);
+            display: grid;
+            place-items: center;
+            color: var(--teal);
+            font-weight: 900;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 8px 25px rgba(16, 42, 43, .06)
+        }
+
+        .step p {
+            color: var(--muted);
+            font-size: .82rem;
+            margin-top: 7px
+        }
+
+        .compare {
+            overflow: auto;
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            background: #fff
+        }
+
+        .compare table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 700px
+        }
+
+        .compare th,
+        .compare td {
+            text-align: left;
+            padding: 15px;
+            border-bottom: 1px solid var(--line);
+            font-size: .84rem
+        }
+
+        .compare th {
+            background: var(--mint)
+        }
+
+        .yes {
+            color: var(--teal);
+            font-weight: 900
+        }
+
+        /* testimonial */
+        .quote {
+            font-size: .92rem
+        }
+
+        .person-line {
+            margin-top: 17px;
+            color: var(--muted);
+            font-size: .8rem
+        }
+
+        .stars5 {
+            color: #d19d27;
+            letter-spacing: 2px
+        }
+
+        /* pricing */
+        .pricing {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px
+        }
+
+        .price {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            padding: 26px
+        }
+
+        .price.featured {
+            border: 2px solid var(--teal);
+            transform: translateY(-5px)
+        }
+
+        .price h3 {
+            font-size: 1.05rem
+        }
+
+        .amount {
+            font-size: 2.1rem;
+            font-weight: 900;
+            margin: 13px 0
+        }
+
+        .amount small {
+            font-size: .78rem;
+            color: var(--muted);
+            font-weight: 600
+        }
+
+        .price ul {
+            list-style: none;
+            margin: 18px 0 22px
+        }
+
+        .price li {
+            padding: 7px 0;
+            font-size: .84rem;
+            color: var(--muted)
+        }
+
+        .price li:before {
+            content: "✓";
+            color: var(--teal);
+            font-weight: 900;
+            margin-right: 8px
+        }
+
+        /* locations / schools */
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px
+        }
+
+        .location-list {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 20px
+        }
+
+        .location-list span {
+            background: #fff;
+            border: 1px solid var(--line);
+            padding: 8px 11px;
+            border-radius: 999px;
+            font-size: .78rem;
+            font-weight: 800
+        }
+
+        .contact-box {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            padding: 25px
+        }
+
+        .contact-box p {
+            color: var(--muted);
+            margin: 8px 0
+        }
+
+        .school-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px
+        }
+
+        .school-item {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            padding: 20px
+        }
+
+        .school-item h3 {
+            font-size: .95rem
+        }
+
+        .school-item p {
+            font-size: .8rem;
+            color: var(--muted);
+            margin-top: 7px
+        }
+
+        /* faq */
+        .faq {
+            max-width: 850px
+        }
+
+        .faq-item {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 15px;
+            margin-bottom: 10px;
+            overflow: hidden
+        }
+
+        .faq-q {
+            width: 100%;
+            background: transparent;
+            border: 0;
+            padding: 17px 18px;
+            text-align: left;
+            font-weight: 800;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px
+        }
+
+        .faq-a {
+            display: none;
+            padding: 0 18px 18px;
+            color: var(--muted);
+            font-size: .88rem
+        }
+
+        .faq-item.open .faq-a {
+            display: block
+        }
+
+        .faq-item.open .faq-q span {
+            transform: rotate(45deg)
+        }
+
+        /* CTA/footer */
+        .final-cta {
+            background: linear-gradient(135deg, #0d3030, #0b6b63);
+            color: #fff
+        }
+
+        .final-cta .section-head p {
+            color: #b9cfcb
+        }
+
+        .cta-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 25px;
+            align-items: center
+        }
+
+        .footer {
+            background: #0a2525;
+            color: #d4e4e1;
+            padding: 55px 0 25px
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr repeat(3, 1fr);
+            gap: 35px
+        }
+
+        .footer h3,
+        .footer h4 {
+            color: #fff;
+            margin-bottom: 13px
+        }
+
+        .footer p,
+        .footer a {
+            font-size: .82rem;
+            color: #a9c1be
+        }
+
+        .footer a {
+            display: block;
+            margin: 7px 0
+        }
+
+        .footer a:hover {
+            color: #fff
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, .1);
+            margin-top: 35px;
+            padding-top: 18px;
+            font-size: .75rem;
+            color: #829a97
+        }
+
+        .cookie {
+            position: fixed;
+            left: 20px;
+            bottom: 20px;
+            max-width: 440px;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 15px;
+            box-shadow: 0 18px 50px rgba(0, 0, 0, .16);
+            z-index: 1100;
+            font-size: .78rem
+        }
+
+        .cookie button {
+            border: 0;
+            background: var(--teal);
+            color: #fff;
+            border-radius: 9px;
+            padding: 8px 12px;
+            margin-top: 9px;
+            font-weight: 800
+        }
+
+        .no-results {
+            display: none;
+            padding: 35px;
+            text-align: center;
+            background: #fff;
+            border: 1px dashed var(--line);
+            border-radius: 18px;
+            color: var(--muted)
+        }
+
+        @keyframes spin {
+            to {
+                transform: translate(-50%, -50%) rotate(360deg)
+            }
+        }
+
+        @media(max-width:1000px) {
+
+            .hero-grid,
+            .location-grid,
+            .dashboard {
+                grid-template-columns: 1fr
+            }
+
+            .hero-art {
+                height: 470px
+            }
+
+            .grid4 {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .mentor-grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .course-grid,
+            .pricing {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .paths {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+        }
+
+        @media(max-width:700px) {
+            body {
+                padding-top: 68px
+            }
+
+            .top-navbar {
+                height: 68px
+            }
+
+            .top-nav-container {
+                gap: 8px
+            }
+
+            .brand-word {
+                font-size: .9rem
+            }
+
+            .top-search {
+                display: none
+            }
+
+            .login {
+                padding: 9px 14px;
+                font-size: .8rem
+            }
+
+            .drawer {
+                top: 68px;
+                height: calc(100vh - 68px)
+            }
+
+            .overlay {
+                inset: 68px 0 0
+            }
+
+            .section {
+                padding: 65px 0
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 65px 0
+            }
+
+            .hero h1 {
+                font-size: clamp(2.7rem, 13vw, 4.2rem)
+            }
+
+            .hero-art {
+                height: 410px
+            }
+
+            .orbit {
+                width: 320px;
+                height: 320px
+            }
+
+            .hero-card {
+                width: 265px;
+                height: 330px
+            }
+
+            .hero-person {
+                width: 145px;
+                height: 235px
+            }
+
+            .hero-person:before {
+                left: 31px
+            }
+
+            .hero-person:after {
+                left: 38px
+            }
+
+            .grid3,
+            .school-grid,
+            .steps {
+                grid-template-columns: 1fr
+            }
+
+            .grid4,
+            .course-grid,
+            .pricing,
+            .mentor-grid {
+                grid-template-columns: 1fr
+            }
+
+            .steps:before {
+                display: none
+            }
+
+            .step {
+                padding: 0 0 28px
+            }
+
+            .cta-inner {
+                flex-direction: column;
+                align-items: flex-start
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr
+            }
+
+            .cookie {
+                left: 10px;
+                right: 10px;
+                bottom: 10px
+            }
+
+            .float {
+                font-size: .7rem
+            }
+
+            .f2 {
+                left: 0
+            }
+
+            .f1 {
+                right: 0
+            }
+        }
+    </style>
+</head>
+
+<body id="top">
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="drawer" id="drawer">
+        <h3>Explore Smart Class Connect</h3>
+        <a href="#top">Home</a><a href="#courses">Courses</a><a href="#quiz">Quiz</a><a href="#mentors">Mentors</a><a
+            href="#pricing">Pricing</a><a href="#curriculum">Curriculum</a><a href="#programs">Webinars & Programs</a><a
+            href="#schools">For Schools</a><a href="#reviews">Feedback</a><a href="#about">About</a><a
+            href="#faq">FAQ</a><a href="#contact">Contact</a>
+        <div class="drawer-cta"><a class="btn btn-primary" href="https://www.smartclassconnect.com/s/pages/bookclass"
+                target="_blank">Book Free Demo →</a></div>
+    </aside>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="eyebrow">Global online learning platform</div>
+                    <h1>Find the right teacher. <span>Learn without limits.</span></h1>
+                    <p>Smart Class Connect helps families connect with certified online tutors for CBSE, IGCSE, IB
+                        Diploma, GCSE, A-Level, AP and Cambridge curricula — with live, personalised learning from
+                        wherever you are.</p>
+                    <div class="hero-actions"><a class="btn btn-primary"
+                            href="https://www.smartclassconnect.com/s/pages/bookclass" target="_blank">Book Free Demo
+                            →</a><a class="btn btn-light" href="#courses">Explore Classes</a></div>
+                    <div class="trust"><span class="stars">★★★★★</span><strong>4.9/5</strong><span>500+
+                            reviews</span><span>120+ countries</span></div>
+                </div>
+                <div class="hero-art">
+                    <div class="orbit"></div>
+                    <div class="hero-card">
+                        <div class="live-badge"><i></i>LIVE CLASS</div>
+                        <div class="hero-person"></div>
+                    </div>
+                    <div class="float f1"><strong>AI Progress</strong>85% overall</div>
+                    <div class="float f2"><strong>Math · Algebra</strong>3 tasks pending</div>
+                    <div class="float f3"><strong>Certificate earned</strong>Weekly goal 4/5</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">Why SCC</div>
+                    <h2>More than a tutor. A complete learning journey.</h2>
+                    <p>Everything students and parents need to make online learning clearer, more connected and more
+                        effective.</p>
+                </div>
+                <div class="grid4">
+                    <div class="card">
+                        <div class="icon">◎</div>
+                        <h3>Global Teachers</h3>
+                        <p>Connect with experienced educators from the UAE and around the world.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">◉</div>
+                        <h3>Live Interactive Classes</h3>
+                        <p>Ask, discuss, practise and learn together in real time.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">✦</div>
+                        <h3>Personalised Learning</h3>
+                        <p>Lessons adapt to goals, level, pace and learning style.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">↗</div>
+                        <h3>Progress Tracking</h3>
+                        <p>Attendance, scores, streaks and learning progress in one place.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">★</div>
+                        <h3>Expert Mentorship</h3>
+                        <p>Educators focus on understanding, confidence and long-term growth.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">◷</div>
+                        <h3>Flexible Scheduling</h3>
+                        <p>Find classes that work around school, family and activities.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">⌂</div>
+                        <h3>Safe Learning</h3>
+                        <p>A structured, supportive environment for students.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon">♡</div>
+                        <h3>Student Support</h3>
+                        <p>Help with class questions, goals and learning decisions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section soft" id="courses">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">Popular online classes</div>
+                    <h2>Courses families can start today.</h2>
+                    <p>Hand-picked programs plus curriculum-focused tutoring for students and professionals worldwide.
+                    </p>
+                </div>
+                <div class="course-tools"><button class="filter active" data-filter="all">All</button><button
+                        class="filter" data-filter="school">School</button><button class="filter"
+                        data-filter="exam">Exam Prep</button><button class="filter" data-filter="coding">Coding &
+                        AI</button><button class="filter" data-filter="language">Languages</button><button
+                        class="filter" data-filter="career">Career</button></div>
+                <div class="course-grid" id="courseGrid">
+                    <div class="course" data-cat="coding">
+                        <div class="course-top"><span class="pill">Bestseller</span><b>★ 4.9</b></div>
+                        <div class="course-body">
+                            <h3>Python Programming for Beginners</h3>
+                            <p>Build coding confidence from fundamentals to practical projects.</p>
+                            <div class="meta"><span class="pill">Beginner</span><span class="pill">20 Hours</span></div>
+                        </div>
+                    </div>
+                    <div class="course" data-cat="exam">
+                        <div class="course-top"><span class="pill">IGCSE</span><b>★ 4.8</b></div>
+                        <div class="course-body">
+                            <h3>IGCSE Mathematics (0580)</h3>
+                            <p>Cambridge-aligned maths with mark schemes and past-paper practice.</p>
+                            <div class="meta"><span class="pill">40 Hours</span><span class="pill">Grade 9–10</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course" data-cat="language">
+                        <div class="course-top"><span class="pill">Popular</span><b>★ 4.8</b></div>
+                        <div class="course-body">
+                            <h3>English Speaking Mastery</h3>
+                            <p>Live spoken English classes for everyday confidence and communication.</p>
+                            <div class="meta"><span class="pill">All Levels</span><span class="pill">15 Hours</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course" data-cat="coding">
+                        <div class="course-top"><span class="pill">Advanced</span><b>★ 4.7</b></div>
+                        <div class="course-body">
+                            <h3>Machine Learning with Python</h3>
+                            <p>Advanced live machine learning classes using Python.</p>
+                            <div class="meta"><span class="pill">30 Hours</span><span class="pill">AI / ML</span></div>
+                        </div>
+                    </div>
+                    <div class="course" data-cat="language">
+                        <div class="course-top"><span class="pill">Beginner</span><b>★ 4.8</b></div>
+                        <div class="course-body">
+                            <h3>French Language A1 to B2</h3>
+                            <p>Live French language classes from beginner to upper-intermediate.</p>
+                            <div class="meta"><span class="pill">25 Hours</span><span class="pill">A1–B2</span></div>
+                        </div>
+                    </div>
+                    <div class="course" data-cat="career">
+                        <div class="course-top"><span class="pill">Certificate</span><b>★ 4.6</b></div>
+                        <div class="course-body">
+                            <h3>Hotel Management Certificate</h3>
+                            <p>Three-month online hotel management and hospitality certificate.</p>
+                            <div class="meta"><span class="pill">3 Months</span><span class="pill">Live</span></div>
+                        </div>
+                    </div>
+                    <div class="course" data-cat="exam">
+                        <div class="course-top"><span class="pill">IB Diploma</span><b>★ 4.8</b></div>
+                        <div class="course-body">
+                            <h3>IB Diploma Tuition — Math AA/AI, Physics, Chemistry & Biology</h3>
+                            <p>HL and SL support, IA guidance, lab write-ups and exam technique.</p>
+                            <div class="meta"><span class="pill">HL / SL</span><span class="pill">IB</span></div>
+                        </div>
+                    </div>
+                    <div class="course" data-cat="exam">
+                        <div class="course-top"><span class="pill">CBSE</span><b>★ 4.8</b></div>
+                        <div class="course-body">
+                            <h3>CBSE Grade 9–12 Board Exam Preparation</h3>
+                            <p>Concept-first teaching, mock tests, performance analysis and study plans.</p>
+                            <div class="meta"><span class="pill">Grade 9–12</span><span class="pill">Board Prep</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course" data-cat="exam">
+                        <div class="course-top"><span class="pill">Cambridge</span><b>★ 4.8</b></div>
+                        <div class="course-body">
+                            <h3>IGCSE Grade 9–10 Tuition</h3>
+                            <p>Math, Physics, Chemistry, Biology and English with past-paper practice.</p>
+                            <div class="meta"><span class="pill">Grade 9–10</span><span class="pill">IGCSE</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="no-results" id="noResults">No courses found. Try another category or search term.</div>
+            </div>
+        </section>
+
+        <section class="section" id="board-programs">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">Board & diploma preparation</div>
+                    <h2>Curriculum-specific support for important exams.</h2>
+                    <p>Structured programs for IB Diploma, CBSE and IGCSE students with focused practice and progress
+                        tracking.</p>
+                </div>
+                <div class="grid3">
+                    <div class="card"><span class="pill">IB Diploma</span>
+                        <h3 style="margin-top:18px">Math AA/AI, Physics, Chemistry & Biology</h3>
+                        <p>Higher and Standard Level support, Internal Assessment guidance, lab write-ups and exam
+                            technique tailored to IB mark schemes.</p>
+                        <div class="meta" style="margin-top:15px"><span class="pill">IB Math HL</span><span
+                                class="pill">IA Support</span><span class="pill">Extended Essay</span></div>
+                    </div>
+                    <div class="card"><span class="pill">CBSE Grade 9–12</span>
+                        <h3 style="margin-top:18px">Board Exam Preparation</h3>
+                        <p>Concept-first teaching across Math, Science, English, Social Science and Commerce, with mock
+                            tests and revision timetables.</p>
+                        <div class="meta" style="margin-top:15px"><span class="pill">Mock Tests</span><span
+                                class="pill">Class 10 & 12</span><span class="pill">Study Plans</span></div>
+                    </div>
+                    <div class="card"><span class="pill">IGCSE Grade 9–10</span>
+                        <h3 style="margin-top:18px">Cambridge Curriculum Tuition</h3>
+                        <p>Math, Physics, Chemistry, Biology and English taught with emphasis on Cambridge command
+                            words, mark schemes and past-paper technique.</p>
+                        <div class="meta" style="margin-top:15px"><span class="pill">Math</span><span
+                                class="pill">Sciences</span><span class="pill">English</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section dark" id="how">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow" style="color:#7ad6c8">How it works</div>
+                    <h2>From goal to growth in four simple steps.</h2>
+                    <p>Getting started is designed to be clear for both students and parents.</p>
+                </div>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-no">01</div>
+                        <h3>Book a Demo</h3>
+                        <p>Schedule your free trial session.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-no">02</div>
+                        <h3>Choose Your Course</h3>
+                        <p>Select a subject, curriculum or goal.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-no">03</div>
+                        <h3>Attend Live Classes</h3>
+                        <p>Join interactive sessions with expert teachers.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-no">04</div>
+                        <h3>Track Your Progress</h3>
+                        <p>Monitor learning achievements and feedback.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="mentors">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">Meet our expert mentors</div>
+                    <h2>Teachers with real subject expertise.</h2>
+                    <p>Explore examples from the mentor network described in the mentor-provided homepage.</p>
+                </div>
+                <div class="mentor-grid">
+                    <div class="mentor">
+                        <div class="mentor-avatar">👨‍🏫</div>
+                        <h3>Dr. Samarjit Roy</h3>
+                        <p>Chief Mentor & Senior Academic Advisor · PhD in Education · 25+ yrs · 1000+ students · ★ 5.0
+                        </p><a class="btn btn-light" href="https://www.smartclassconnect.com/s/pages/our-mentors"
+                            target="_blank">Book Session</a>
+                    </div>
+                    <div class="mentor">
+                        <div class="mentor-avatar">👩‍🏫</div>
+                        <h3>Dr. Amrita Bharadwaj</h3>
+                        <p>Languages & Literature · PhD in English · 10 yrs · 400+ students · ★ 4.9</p><a
+                            class="btn btn-light" href="https://www.smartclassconnect.com/s/pages/our-mentors"
+                            target="_blank">Book Session</a>
+                    </div>
+                    <div class="mentor">
+                        <div class="mentor-avatar">👩‍🔬</div>
+                        <h3>Dr. Finaz Khan</h3>
+                        <p>Chemistry · PhD in Chemistry · 9 yrs · 400+ students · ★ 4.9</p><a class="btn btn-light"
+                            href="https://www.smartclassconnect.com/s/pages/our-mentors" target="_blank">Book
+                            Session</a>
+                    </div>
+                    <div class="mentor">
+                        <div class="mentor-avatar">👨‍💻</div>
+                        <h3>Debasish Nandi</h3>
+                        <p>Computer Science & Coding · MSc Computer Science · 10 yrs · 300+ students · ★ 4.8</p><a
+                            class="btn btn-light" href="https://www.smartclassconnect.com/s/pages/our-mentors"
+                            target="_blank">Book Session</a>
+                    </div>
+                    <div class="mentor">
+                        <div class="mentor-avatar">👨‍🏫</div>
+                        <h3>Mohammad Abdi</h3>
+                        <p>German Language · B.A. German Translation · 8+ yrs · 350+ students · ★ 4.8</p><a
+                            class="btn btn-light" href="https://www.smartclassconnect.com/s/pages/our-mentors"
+                            target="_blank">Book Session</a>
+                    </div>
+                    <div class="mentor">
+                        <div class="mentor-avatar">👩‍🔬</div>
+                        <h3>Arpita Deb</h3>
+                        <p>Organic Chemistry · Masters in Chemistry · 2 yrs · 150+ students · ★ 4.8</p><a
+                            class="btn btn-light" href="https://www.smartclassconnect.com/s/pages/our-mentors"
+                            target="_blank">Book Session</a>
+                    </div>
+                    <div class="mentor">
+                        <div class="mentor-avatar">👩‍🔬</div>
+                        <h3>Rubeena Kanakkayil</h3>
+                        <p>Food Science & Technology · MSc Food Science & Technology · 5 yrs · 200+ students · ★ 4.8</p>
+                        <a class="btn btn-light" href="https://www.smartclassconnect.com/s/pages/our-mentors"
+                            target="_blank">Book Session</a>
+                    </div>
+                    <div class="mentor">
+                        <div class="mentor-avatar">👩‍💼</div>
+                        <h3>Vedika Ganty</h3>
+                        <p>Economics & Finance · MA Hons Economics + MBA Finance · 3 yrs · 250+ students · ★ 4.9</p><a
+                            class="btn btn-light" href="https://www.smartclassconnect.com/s/pages/our-mentors"
+                            target="_blank">Book Session</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section soft" id="match">
+            <div class="container">
+                <div class="location-grid">
+                    <div>
+                        <div class="eyebrow">Teacher matching</div>
+                        <h2>Personalised teacher matching, made simple.</h2>
+                        <p style="color:var(--muted);margin:16px 0 23px">Tell us what you want to learn and we'll help
+                            connect you with an educator suited to your goals, subject and schedule.</p><a
+                            class="btn btn-primary" href="https://www.smartclassconnect.com/s/pages/bookclass"
+                            target="_blank">Find My Teacher →</a>
+                        <p style="font-size:.78rem;color:var(--muted);margin-top:12px">Free guidance · No commitment</p>
+                    </div>
+                    <div class="card"><span class="pill">Example match</span>
+                        <div style="margin-top:18px"><b>3 expert teachers matched for you</b>
+                            <p>Sarah K. · 4.9★ · Mathematics</p>
+                            <p>Arjun P. · 4.8★ · 7 yrs</p>
+                            <p>Lina M. · 5.0★ · Exam prep</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="curriculum">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">Explore our curriculum</div>
+                    <h2>Choose where you want to go.</h2>
+                    <p>Clear pathways for academic success, confidence and future-ready skills.</p>
+                </div>
+                <div class="grid4">
+                    <div class="program"><small>01</small>
+                        <h3>School Success</h3>
+                        <p>Grades 1–12 and curriculum-based learning.</p><a href="#courses">Find a class →</a>
+                    </div>
+                    <div class="program"><small>02</small>
+                        <h3>Exam Preparation</h3>
+                        <p>Practice, revision and structured preparation.</p><a href="#board-programs">Prepare smarter
+                            →</a>
+                    </div>
+                    <div class="program"><small>03</small>
+                        <h3>Coding & Technology</h3>
+                        <p>Programming, AI and future-ready technical skills.</p><a href="#courses">Explore coding →</a>
+                    </div>
+                    <div class="program"><small>04</small>
+                        <h3>Communication & Languages</h3>
+                        <p>English speaking and communication development.</p><a href="#courses">Build confidence →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section dark" id="dashboard">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow" style="color:#7ad6c8">Everything you need in one dashboard</div>
+                    <h2>See the learning journey, not just the next class.</h2>
+                    <p>Parents get a live view of attendance, homework and progress, while students can follow their
+                        learning momentum.</p>
+                </div>
+                <div class="dashboard">
+                    <div class="dash-main">
+                        <div style="display:flex;justify-content:space-between;gap:10px">
+                            <div><small style="color:#a8c2bf">SCC · Overview</small>
+                                <h3 style="margin-top:7px">Good morning, Ayaan 👋</h3>
+                            </div><span class="pill">Student dashboard</span>
+                        </div>
+                        <div class="dash-stats">
+                            <div class="stat"><small>Course completion</small><b>78%</b></div>
+                            <div class="stat"><small>Weekly learning</small><b>6.4h</b></div>
+                            <div class="stat"><small>Quiz score</small><b>92%</b></div>
+                        </div><small style="color:#a8c2bf">Course completion</small>
+                        <div class="progressbar" style="margin-top:7px"><i></i></div>
+                    </div>
+                    <div class="dash-side">
+                        <h3>Upcoming class</h3>
+                        <p style="margin:8px 0 15px">Maths · 7:30 PM</p>
+                        <div class="task">English · Essay Draft <b style="float:right">Pending</b></div>
+                        <div class="task">Science · Lab Report <b style="float:right">Done</b></div>
+                        <div class="task">Attendance <b style="float:right">96%</b></div>
+                        <p style="margin-top:18px">Teacher feedback</p>
+                        <div class="task">“Excellent progress in algebra this week.”</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="quiz">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">Interactive learning</div>
+                    <h2>Ready to test your knowledge?</h2>
+                    <p>Pick a subject, set your preferences and dive into an interactive quiz experience.</p>
+                </div>
+                <div class="grid4"><a class="card" href="https://www.smartclassconnect.com/s/pages/quiz?subject=math"
+                        target="_blank">
+                        <div class="icon">∑</div>
+                        <h3>Math</h3>
+                        <p>Practice and see how you stack up.</p>
+                    </a><a class="card" href="https://www.smartclassconnect.com/s/pages/quiz?subject=science"
+                        target="_blank">
+                        <div class="icon">⚗</div>
+                        <h3>Science</h3>
+                        <p>Challenge your concepts.</p>
+                    </a><a class="card" href="https://www.smartclassconnect.com/s/pages/quiz?subject=history"
+                        target="_blank">
+                        <div class="icon">⌛</div>
+                        <h3>History</h3>
+                        <p>Test your recall and understanding.</p>
+                    </a><a class="card" href="https://www.smartclassconnect.com/s/pages/quiz?subject=geography"
+                        target="_blank">
+                        <div class="icon">◎</div>
+                        <h3>Geography</h3>
+                        <p>Explore and test your knowledge.</p>
+                    </a></div>
+            </div>
+        </section>
+
+        <section class="section soft" id="programs">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">Future-ready programs</div>
+                    <h2>Learning beyond school subjects.</h2>
+                    <p>Mentor-provided content also highlights career-focused learning for professionals and aspiring
+                        hospitality leaders.</p>
+                </div>
+                <div class="grid3">
+                    <div class="card"><span class="pill">High demand · Live</span>
+                        <h3 style="margin-top:17px">Hotel Management Certificate Course</h3>
+                        <p>100% online live classes, industry-recognized certificate and flexible schedule.</p><a
+                            class="btn btn-primary" style="margin-top:16px"
+                            href="https://www.smartclassconnect.com/s/pages/hotel-management" target="_blank">Explore
+                            Program</a>
+                    </div>
+                    <div class="card"><span class="pill">Professional</span>
+                        <h3 style="margin-top:17px">Corporate Training & Public Speaking</h3>
+                        <p>Public speaking, leadership, team building and presentation skills for professionals.</p><a
+                            class="btn btn-primary" style="margin-top:16px"
+                            href="https://www.smartclassconnect.com/s/pages/corporate-training" target="_blank">Explore
+                            Program</a>
+                    </div>
+                    <div class="card"><span class="pill">Upskilling</span>
+                        <h3 style="margin-top:17px">Programs for Working Professionals</h3>
+                        <p>Flexible weekend and evening schedules with industry-recognized certificates.</p><a
+                            class="btn btn-light" style="margin-top:16px" href="#courses">View Learning Options</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">About Smart Class Connect</div>
+                    <h2>A global classroom, wherever you are.</h2>
+                    <p>Smart Class Connect is a UAE-based online education platform connecting students with global
+                        teachers through live interactive classes and digital learning tools.</p>
+                </div>
+                <div class="grid4">
+                    <div class="card">
+                        <h3>120+ Countries</h3>
+                        <p>Learners connected daily.</p>
+                    </div>
+                    <div class="card">
+                        <h3>2,000+ Teachers</h3>
+                        <p>Global and vetted educators.</p>
+                    </div>
+                    <div class="card">
+                        <h3>50K+ Students</h3>
+                        <p>Happy learners across regions.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Live & Interactive</h3>
+                        <p>Real-time classes, not pre-recorded videos.</p>
+                    </div>
+                </div>
+                <div class="location-list"><span>UAE</span><span>India</span><span>Qatar</span><span>Saudi
+                        Arabia</span><span>USA</span><span>UK</span><span>Singapore</span><span>Australia</span><span>South
+                        Africa</span><span>Sri Lanka</span><span>Japan</span><span>Canada</span><span>Morocco</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section soft" id="reviews">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">Student & parent feedback</div>
+                    <h2>What learners say about the experience.</h2>
+                </div>
+                <div class="grid3">
+                    <div class="card">
+                        <div class="stars5">★★★★★</div>
+                        <p class="quote">“Smart Class Connect is more than a platform, it's my family's learning
+                            revolution.”</p>
+                        <div class="person-line">Fahad Khan · Parent, Dubai</div>
+                    </div>
+                    <div class="card">
+                        <div class="stars5">★★★★★</div>
+                        <p class="quote">“Learning became enjoyable with their interactive classes and support.”</p>
+                        <div class="person-line">Mehak Ahmed · IGCSE Student</div>
+                    </div>
+                    <div class="card">
+                        <div class="stars5">★★★★★</div>
+                        <p class="quote">“The AI doubt-solving feature saves so much time and is super helpful.”</p>
+                        <div class="person-line">Nitya Verma · Grade 10 Student</div>
+                    </div>
+                    <div class="card">
+                        <div class="stars5">★★★★★</div>
+                        <p class="quote">“Incredible tutors and personalized feedback at every step.”</p>
+                        <div class="person-line">Arjun Sharma · IB Student</div>
+                    </div>
+                    <div class="card">
+                        <div class="stars5">★★★★★</div>
+                        <p class="quote">“A great platform for busy professionals who want to upgrade their skills.”</p>
+                        <div class="person-line">Rohan Mehta · Working Professional</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="compare">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">Why choose SCC</div>
+                    <h2>See how the platform compares.</h2>
+                </div>
+                <div class="compare">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Learning experience</th>
+                                <th>Smart Class Connect</th>
+                                <th>Other platforms</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Learning style</td>
+                                <td class="yes">AI-personalized</td>
+                                <td>One-size-fits-all</td>
+                            </tr>
+                            <tr>
+                                <td>Classroom</td>
+                                <td class="yes">Built-in live classroom</td>
+                                <td>Often relies on external meeting tools</td>
+                            </tr>
+                            <tr>
+                                <td>Homework review</td>
+                                <td class="yes">AI-assisted review</td>
+                                <td>Manual checking only</td>
+                            </tr>
+                            <tr>
+                                <td>Tutor matching</td>
+                                <td class="yes">Instant AI match</td>
+                                <td>Manual browsing/search</td>
+                            </tr>
+                            <tr>
+                                <td>Parent visibility</td>
+                                <td class="yes">Live dashboard</td>
+                                <td>Limited or none</td>
+                            </tr>
+                            <tr>
+                                <td>Progress reporting</td>
+                                <td class="yes">Ongoing analytics</td>
+                                <td>Basic, infrequent reports</td>
+                            </tr>
+                            <tr>
+                                <td>School partnerships</td>
+                                <td class="yes">Dedicated portal</td>
+                                <td>Usually not offered</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="pricing">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">Flexible plans</div>
+                    <h2>Choose the perfect plan for your learning journey.</h2>
+                    <p>Plans can be selected around your schedule and learning goals.</p>
+                </div>
+                <div class="pricing">
+                    <div class="price"><span class="pill">Monthly</span>
+                        <h3 style="margin-top:14px">Basic</h3>
+                        <div class="amount">AED 299 <small>/month</small></div>
+                        <ul>
+                            <li>4 classes per month</li>
+                            <li>1-on-1 sessions</li>
+                            <li>Progress reports</li>
+                            <li>Email support</li>
+                            <li>Basic learning materials</li>
+                        </ul><a class="btn btn-primary" href="https://www.smartclassconnect.com/s/pages/bookclass"
+                            target="_blank">Book Free Demo</a>
+                    </div>
+                    <div class="price featured"><span class="pill">Most Popular</span>
+                        <h3 style="margin-top:14px">Plus</h3>
+                        <div class="amount">AED 499 <small>/month</small></div>
+                        <ul>
+                            <li>8 classes per month</li>
+                            <li>1-on-1 sessions</li>
+                            <li>Progress reports</li>
+                            <li>Priority support</li>
+                            <li>Advanced learning materials</li>
+                            <li>Homework assistance</li>
+                        </ul><a class="btn btn-primary" href="https://www.smartclassconnect.com/s/pages/bookclass"
+                            target="_blank">Book Free Demo</a>
+                    </div>
+                    <div class="price"><span class="pill">Premium</span>
+                        <h3 style="margin-top:14px">Premium</h3>
+                        <div class="amount">AED 899 <small>/month</small></div>
+                        <ul>
+                            <li>16 classes per month</li>
+                            <li>Detailed progress reports</li>
+                            <li>24/7 priority support</li>
+                            <li>Premium learning materials</li>
+                            <li>Homework assistance</li>
+                            <li>Monthly parent meetings</li>
+                            <li>Exam preparation</li>
+                        </ul><a class="btn btn-primary" href="https://www.smartclassconnect.com/s/pages/bookclass"
+                            target="_blank">Book Free Demo</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section soft" id="schools">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">For schools</div>
+                    <h2>Bring Smart Class Connect to your school.</h2>
+                    <p>Extend classroom learning with live digital sessions, teacher training and school-wide analytics.
+                    </p>
+                </div>
+                <div class="school-grid">
+                    <div class="school-item">
+                        <h3>Digital Classrooms</h3>
+                        <p>Live sessions alongside regular teaching.</p>
+                    </div>
+                    <div class="school-item">
+                        <h3>Quiz Competitions</h3>
+                        <p>Inter-class and inter-school events.</p>
+                    </div>
+                    <div class="school-item">
+                        <h3>Coding Programs</h3>
+                        <p>Structured coding tracks by grade.</p>
+                    </div>
+                    <div class="school-item">
+                        <h3>Teacher Training</h3>
+                        <p>Workshops on digital teaching tools.</p>
+                    </div>
+                    <div class="school-item">
+                        <h3>Analytics Dashboard</h3>
+                        <p>School-wide performance visibility.</p>
+                    </div>
+                    <div class="school-item">
+                        <h3>Student Reports</h3>
+                        <p>Consolidated reporting for staff.</p>
+                    </div>
+                </div><a class="btn btn-primary" style="margin-top:22px"
+                    href="mailto:support@smartclassconnect.com?subject=School%20Partnership">Partner With Us</a>
+            </div>
+        </section>
+
+        <section class="section" id="locations">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">Global & local reach</div>
+                    <h2>Online classes in the UAE and worldwide.</h2>
+                    <p>Families can access live online tutoring without commuting, with support across major cities,
+                        curricula and time zones.</p>
+                </div>
+                <div class="location-grid">
+                    <div>
+                        <h3>Online Classes in UAE for Every City</h3>
+                        <p style="color:var(--muted);margin-top:10px">Certified tutors for school support, exam
+                            preparation, spoken English, maths, science, coding, business English, corporate training
+                            and hotel management.</p>
+                        <div class="location-list"><span>Dubai</span><span>Abu
+                                Dhabi</span><span>Sharjah</span><span>Ajman</span><span>Ras Al
+                                Khaimah</span><span>Fujairah</span></div>
+                        <div class="grid3" style="margin-top:20px">
+                            <div class="card">
+                                <h3>Dubai</h3>
+                                <p>School support, exam prep and business English.</p>
+                            </div>
+                            <div class="card">
+                                <h3>Abu Dhabi</h3>
+                                <p>CBSE, IGCSE and IB with flexible timings.</p>
+                            </div>
+                            <div class="card">
+                                <h3>Sharjah</h3>
+                                <p>Math, English, science and coding online.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3>Top tutors, cities and subjects worldwide</h3>
+                        <p style="color:var(--muted);margin-top:10px">The mentor network supports UAE & GCC, India &
+                            South Asia, USA/UK/Canada, APAC and Africa, including Math, English, Science, Arabic, Hindi,
+                            Accounting, SAT, IELTS, coding, IB, CBSE and IGCSE.</p>
+                        <div class="location-list"><span>UAE & GCC</span><span>India & South
+                                Asia</span><span>USA</span><span>UK</span><span>Canada</span><span>APAC</span><span>Africa</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="faq">
+            <div class="container">
+                <div class="section-head">
+                    <div class="eyebrow">Help centre</div>
+                    <h2>Frequently asked questions.</h2>
+                    <p>Everything students and parents ask about online tutoring with Smart Class Connect.</p>
+                </div>
+                <div class="faq">
+                    <div class="faq-item"><button class="faq-q">Is Smart Class Connect available
+                            globally?<span>＋</span></button>
+                        <div class="faq-a">Yes. The mentor-provided homepage describes live 1-on-1 classes across the
+                            UAE, USA, UK, Qatar, Saudi Arabia, Singapore, India, Sri Lanka, Africa, Japan, Canada and
+                            120+ countries worldwide.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">Which curriculums does Smart Class Connect
+                            support?<span>＋</span></button>
+                        <div class="faq-a">CBSE, IGCSE, IB Diploma and American curriculum tutoring are highlighted,
+                            alongside coding, AI, STEM, Olympiad, JEE, NEET, SAT and IELTS coaching.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">How do I book a free demo class?<span>＋</span></button>
+                        <div class="faq-a">Use any Book Free Demo button, choose your subject and preferred time, and
+                            the team can schedule a live one-to-one session.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">Does Smart Class Connect offer classes in India and Sri
+                            Lanka?<span>＋</span></button>
+                        <div class="faq-a">Yes. The platform supports CBSE, IGCSE and IB students across India, Sri
+                            Lanka and broader South Asia.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">What subjects and courses are
+                            available?<span>＋</span></button>
+                        <div class="faq-a">Popular options include Math, English, Science, Python and coding, AI, spoken
+                            English, IB Diploma, CBSE and IGCSE preparation, hotel management and corporate
+                            training/public speaking.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">How much does online tuition
+                            cost?<span>＋</span></button>
+                        <div class="faq-a">Pricing depends on subject, curriculum, grade and frequency. The
+                            mentor-provided page lists flexible plans and recommends booking a free demo for a
+                            personalised quote.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">Do you offer trial or demo classes before I
+                            commit?<span>＋</span></button>
+                        <div class="faq-a">Yes. The provided homepage states that plans start with a free demo so
+                            families can meet the mentor and confirm the fit before choosing a billing plan.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">Do you support expat and international students in
+                            Japan?<span>＋</span></button>
+                        <div class="faq-a">Yes. The supplied content states that tutors support expat and international
+                            students in Tokyo and across Japan for IB and international curricula, exam preparation and
+                            English support.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">When should CBSE board exam preparation
+                            start?<span>＋</span></button>
+                        <div class="faq-a">The supplied homepage recommends beginning focused revision from October for
+                            March board examinations, with mock tests and performance tracking.</div>
+                    </div>
+                    <div class="faq-item"><button class="faq-q">Is Smart Class Connect a good online tutor near me,
+                            wherever I live?<span>＋</span></button>
+                        <div class="faq-a">Because classes are live online, the platform can match students with tutors
+                            in their curriculum and timezone regardless of city or country.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section final-cta" id="contact">
+            <div class="container cta-inner">
+                <div class="section-head" style="margin:0">
+                    <div class="eyebrow" style="color:#7ad6c8">Start your journey</div>
+                    <h2>Find the right teacher. Build the right learning habit.</h2>
+                    <p>Explore online classes, private tutoring and personalised learning for students in the UAE and
+                        beyond.</p>
+                </div><a class="btn btn-gold" href="https://www.smartclassconnect.com/s/pages/bookclass"
+                    target="_blank">Book Your Free Demo →</a>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:70px;padding-bottom:70px">
+            <div class="container">
+                <div class="location-grid">
+                    <div>
+                        <div class="eyebrow">Visit our location</div>
+                        <h2>Meydan Grandstand, Dubai, UAE</h2>
+                        <p style="color:var(--muted);margin-top:12px">6th Floor, Al Meydan Rd, Nad Al Sheba 1, Dubai,
+                            United Arab Emirates</p>
+                        <p style="color:var(--muted)">Mon – Sun: 9:00 AM – 7:00 PM</p>
+                    </div>
+                    <div class="contact-box">
+                        <p><b>Email:</b> <a
+                                href="mailto:support@smartclassconnect.com">support@smartclassconnect.com</a></p>
+                        <p><b>Phone:</b> <a href="tel:+971567778216">+971 56 777 8216</a></p><a class="btn btn-light"
+                            href="https://maps.google.com/?cid=17888993552086783898&hl=en-IN&source=embed"
+                            target="_blank">Get Directions →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <div class="cookie" id="cookie"><b>We use cookies</b>
+        <div style="color:var(--muted);margin-top:3px">Cookies help improve your browsing experience.</div><button
+            onclick="document.getElementById('cookie').remove()">Accept</button>
+    </div>
+    <script>
+        const drawer = document.getElementById('drawer'), overlay = document.getElementById('overlay'), menuBtn = document.getElementById('menuBtn');
+        function toggleMenu() { drawer.classList.toggle('open'); overlay.classList.toggle('show') }
+        menuBtn.addEventListener('click', toggleMenu); overlay.addEventListener('click', toggleMenu);
+        drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { drawer.classList.remove('open'); overlay.classList.remove('show') }));
+        // Course filtering and search
+        const filters = document.querySelectorAll('.filter'), courses = document.querySelectorAll('.course');
+        filters.forEach(btn => btn.addEventListener('click', () => { filters.forEach(x => x.classList.remove('active')); btn.classList.add('active'); const cat = btn.dataset.filter; let shown = 0; courses.forEach(c => { const ok = cat === 'all' || c.dataset.cat === cat; c.classList.toggle('hidden', !ok); if (ok) shown++ }); document.getElementById('noResults').style.display = shown ? 'none' : 'block' }));
+        function searchSite() { const q = document.getElementById('siteSearch').value.trim().toLowerCase(); if (!q) { document.getElementById('courses').scrollIntoView(); return } let found = false; courses.forEach(c => { const ok = c.innerText.toLowerCase().includes(q); c.classList.toggle('hidden', !ok); if (ok) found = true }); document.querySelectorAll('.filter').forEach(x => x.classList.remove('active')); document.querySelector('.filter[data-filter="all"]').classList.add('active'); document.getElementById('noResults').style.display = found ? 'none' : 'block'; document.getElementById('courses').scrollIntoView() }
+        document.getElementById('siteSearch').addEventListener('keydown', e => { if (e.key === 'Enter') searchSite() });
+        // FAQ accordion
+        document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+    </script>
+</body>
+
+</html>
